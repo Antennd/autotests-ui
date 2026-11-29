@@ -11,4 +11,4 @@ def test_successful_registration(registration_page: RegistrationPage, dashboard_
     # Заполняем форму регистрации
     registration_page.fill_registration_form(email="user.name@gmail.com", username="username", password="password")
     registration_page.click_registration_button()
-    dashboard_page.check_dashboard_title_text() # В открывшейся странице Dashboard проверяет title
+    dashboard_page.check_visible_dashboard_title() # В открывшейся странице Dashboard проверяет title
